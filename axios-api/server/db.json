@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": 4,
+      "name": "Ngô Xuân Hoàng",
+      "email": "hoàng@gmail.com",
+      "address": "HP",
+      "phone": "123",
+      "status": true,
+      "create_at": 2025
+    },
+    {
+      "id": 2,
+      "name": "Hoàng Xuân",
+      "email": "hoang@gmail.com",
+      "address": "HD",
+      "phone": "234",
+      "status": "true",
+      "create_at": 2025
+    }
+  ]
+}
